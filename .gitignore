@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.preview/
+node_modules/
+**/target/
+.env*
+client_secret*.json
+*token*.json
+*.local.json

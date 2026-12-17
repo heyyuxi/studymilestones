@@ -1,0 +1,11 @@
+{
+  "workspace_cli": "C:/path/to/workspace-cli.exe",
+  "workspace_dir": "C:/path/to/learning-workspace",
+  "github_repo": "example-owner/example-repo",
+  "github_author": "example-owner",
+  "spreadsheet_id": "REPLACE_WITH_YOUR_ID",
+  "python_exe": "C:/path/to/python.exe",
+  "vscode_exe": "C:/path/to/Code.exe",
+  "notebook_relative_path": "",
+  "notebook_date": ""
+}

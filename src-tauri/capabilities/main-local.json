@@ -1,0 +1,17 @@
+{
+  "identifier": "main-local",
+  "description": "Local window; fixed native commands. Demo mode blocks personal actions.",
+  "windows": [
+    "main"
+  ],
+  "permissions": [
+    "core:default",
+    "allow-get-snapshot",
+    "core:window:allow-close",
+    "core:window:allow-minimize",
+    "core:window:allow-toggle-maximize",
+    "core:window:allow-start-dragging",
+    "allow-open-workspace",
+    "allow-open-verified-link"
+  ]
+}
