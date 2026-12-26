@@ -19,7 +19,9 @@ This portfolio edition demonstrates a local-first UI, a versioned snapshot contr
 
 ## Try the demo
 
-Download or clone this repository, then open `frontend/index.html` in a modern browser. No account, API key, server, installation, or network access is required. Use keys 1-3 to switch the main views, select activity cells to inspect daily counts, explore achievement tiers and open Settings to change appearance.
+**[Open the live browser demo](https://heyyuxi.github.io/studymilestones/)** ? no sign-in, installation, or API key. Uses fictional sample data only.
+
+For offline use, download or clone this repository, then open `frontend/index.html` in a modern browser. No account, API key, server, installation, or network access is required. Use keys 1-3 to switch the main views, select activity cells to inspect daily counts, explore achievement tiers and open Settings to change appearance.
 
 ![Achievements view with fictional sample data](docs/achievements.png)
 
