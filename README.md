@@ -8,6 +8,18 @@ StudyMilestones is the presentation layer of an existing AI-assisted learning wo
 
 ![Today view with fictional sample data](docs/today.png)
 
+## Tactile interactions
+
+**Activity tiles** ? responsive hover lift, intensity and daily commit details.
+
+![Mouse moving across the activity tiles](docs/activity-hover.gif)
+
+**Achievement cards** ? pointer-driven 3D tilt, moving sheen and rarity-aware edge glow.
+
+![Mouse moving across achievement cards](docs/achievement-hover.gif)
+
+Captured from the live browser demo with fictional sample data; the cursor is overlaid for visibility. Motion respects reduced-motion preferences in the actual application.
+
 ## What you can explore
 
 - **Today:** a compact learning desk with scheduled practice, a GitHub-style activity ledger and an achievement overview.
