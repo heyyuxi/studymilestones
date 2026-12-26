@@ -6,15 +6,15 @@ A local-first, GitHub-connected learning workspace with Steam-inspired achieveme
 
 StudyMilestones is the presentation layer of an existing AI-assisted learning workflow, not a standalone LLM tutor or grading engine. An independent project, not affiliated with GitHub or Valve. The default showcase uses **fictional sample data** and requires no account.
 
-![Today view with fictional sample data](docs/today.png)
+![Today view with fictional sample data](https://heyyuxi.github.io/studymilestones/media/today-demo.png)
 
 ## Tactile interactions
 
-**Activity tiles** ? responsive hover lift, intensity and daily commit details.
+**Activity tiles**: responsive hover lift, intensity and daily commit details.
 
 ![Mouse moving across the activity tiles](docs/activity-hover.gif)
 
-**Achievement cards** ? pointer-driven 3D tilt, moving sheen and rarity-aware edge glow.
+**Achievement cards**: pointer-driven 3D tilt, moving sheen and rarity-aware edge glow.
 
 ![Mouse moving across achievement cards](docs/achievement-hover.gif)
 
@@ -31,11 +31,11 @@ This portfolio edition demonstrates a local-first UI, a versioned snapshot contr
 
 ## Try the demo
 
-**[Open the live browser demo](https://heyyuxi.github.io/studymilestones/)** ? no sign-in, installation, or API key. Uses fictional sample data only.
+**[Open the live browser demo](https://heyyuxi.github.io/studymilestones/)**: no sign-in, installation, or API key. Uses fictional sample data only.
 
 For offline use, download or clone this repository, then open `frontend/index.html` in a modern browser. No account, API key, server, installation, or network access is required. Use keys 1-3 to switch the main views, select activity cells to inspect daily counts, explore achievement tiers and open Settings to change appearance.
 
-![Achievements view with fictional sample data](docs/achievements.png)
+![Achievements view with fictional sample data](https://heyyuxi.github.io/studymilestones/media/achievements-demo.png)
 
 ## Architecture
 
