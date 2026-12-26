@@ -8,9 +8,18 @@ StudyMilestones is the presentation layer of an existing AI-assisted learning wo
 
 ![Today view with fictional sample data](docs/today.png)
 
+## What you can explore
+
+- **Today:** a compact learning desk with scheduled practice, a GitHub-style activity ledger and an achievement overview.
+- **Journey:** dated learning records and separate diagnostic progress; repository activity is not used as a mastery score.
+- **Achievements:** evidence-backed unlock states, difficulty-based rarity, interactive collectible treatments and a separate illustrative roadmap of planned challenges.
+- **Appearance:** three themes, three activity-graph styles, keyboard navigation and reduced-motion controls.
+
+This portfolio edition demonstrates a local-first UI, a versioned snapshot contract and explicit separation of demo data from personal integrations. The default demo uses only fictional records; private learning data, credentials and configuration are not included.
+
 ## Try the demo
 
-Open frontend/index.html in a modern browser. No account, API key, server, installation, or network access is required. Use keys 1-3 to switch the main views, explore the activity graph, inspect achievements, and choose a theme or reduced motion.
+Download or clone this repository, then open `frontend/index.html` in a modern browser. No account, API key, server, installation, or network access is required. Use keys 1-3 to switch the main views, select activity cells to inspect daily counts, explore achievement tiers and open Settings to change appearance.
 
 ![Achievements view with fictional sample data](docs/achievements.png)
 
